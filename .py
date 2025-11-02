@@ -1,0 +1,2 @@
+py = "hand"
+print(py)
